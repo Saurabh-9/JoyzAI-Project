@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Kanban Board Design System - Vibrant & Modern */
+
+@layer base {
+  :root {
+    --background: 240 10% 96%;
+    --foreground: 240 20% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 20% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 20% 15%;
+
+    --primary: 250 80% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 240 10% 93%;
+    --secondary-foreground: 240 15% 25%;
+
+    --muted: 240 8% 90%;
+    --muted-foreground: 240 10% 50%;
+
+    --accent: 240 12% 92%;
+    --accent-foreground: 240 15% 25%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 240 8% 85%;
+    --input: 240 8% 85%;
+    --ring: 250 80% 60%;
+
+    /* Enhanced Kanban colors */
+    --kanban-todo: 210 100% 56%;
+    --kanban-progress: 35 95% 55%;
+    --kanban-done: 142 76% 36%;
+    
+    /* Vibrant column backgrounds with gradients */
+    --column-todo: 210 25% 97%;
+    --column-progress: 35 20% 97%;
+    --column-done: 142 20% 97%;
+    
+    /* Enhanced gradients */
+    --gradient-header: linear-gradient(135deg, hsl(250 80% 60%) 0%, hsl(280 70% 65%) 50%, hsl(310 60% 70%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(240 10% 98%) 100%);
+    --gradient-todo: linear-gradient(135deg, hsl(210 100% 96%) 0%, hsl(210 50% 98%) 100%);
+    --gradient-progress: linear-gradient(135deg, hsl(35 80% 96%) 0%, hsl(35 40% 98%) 100%);
+    --gradient-done: linear-gradient(135deg, hsl(142 60% 96%) 0%, hsl(142 30% 98%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(250 80% 60%) 0%, hsl(280 70% 65%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(240 50% 95%) 0%, hsl(250 30% 97%) 100%);
+    
+    /* Enhanced shadows with color tints */
+    --shadow-card: 0 4px 12px -2px hsl(240 15% 25% / 0.08), 0 8px 24px -4px hsl(240 15% 25% / 0.06);
+    --shadow-card-hover: 0 8px 24px -2px hsl(240 15% 25% / 0.12), 0 16px 32px -4px hsl(240 15% 25% / 0.1);
+    --shadow-column: 0 2px 8px hsl(240 15% 25% / 0.06);
+    --shadow-todo: 0 4px 12px hsl(210 100% 56% / 0.1);
+    --shadow-progress: 0 4px 12px hsl(35 95% 55% / 0.1);
+    --shadow-done: 0 4px 12px hsl(142 76% 36% / 0.1);
+    --shadow-glow: 0 0 20px hsl(250 80% 60% / 0.2);
+    
+    /* Enhanced animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    --transition-spring: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 15% 6%;
+    --foreground: 240 10% 95%;
+
+    --card: 240 15% 8%;
+    --card-foreground: 240 10% 95%;
+
+    --popover: 240 15% 8%;
+    --popover-foreground: 240 10% 95%;
+
+    --primary: 250 80% 65%;
+    --primary-foreground: 240 15% 8%;
+
+    --secondary: 240 15% 12%;
+    --secondary-foreground: 240 10% 85%;
+
+    --muted: 240 15% 12%;
+    --muted-foreground: 240 8% 65%;
+
+    --accent: 240 15% 12%;
+    --accent-foreground: 240 10% 85%;
+
+    --destructive: 0 72% 55%;
+    --destructive-foreground: 240 10% 95%;
+
+    --border: 240 15% 15%;
+    --input: 240 15% 15%;
+    --ring: 250 80% 65%;
+    
+    /* Dark mode Kanban colors */
+    --kanban-todo: 210 100% 65%;
+    --kanban-progress: 35 95% 60%;
+    --kanban-done: 142 76% 45%;
+    
+    /* Dark column backgrounds */
+    --column-todo: 240 15% 10%;
+    --column-progress: 240 15% 10%;
+    --column-done: 240 15% 10%;
+    
+    /* Dark gradients */
+    --gradient-header: linear-gradient(135deg, hsl(250 80% 65%) 0%, hsl(280 70% 70%) 50%, hsl(310 60% 75%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(240 15% 8%) 0%, hsl(240 15% 10%) 100%);
+    --gradient-todo: linear-gradient(135deg, hsl(240 15% 10%) 0%, hsl(210 20% 12%) 100%);
+    --gradient-progress: linear-gradient(135deg, hsl(240 15% 10%) 0%, hsl(35 15% 12%) 100%);
+    --gradient-done: linear-gradient(135deg, hsl(240 15% 10%) 0%, hsl(142 15% 12%) 100%);
+    --gradient-primary: linear-gradient(135deg, hsl(250 80% 65%) 0%, hsl(280 70% 70%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(240 15% 12%) 0%, hsl(250 15% 15%) 100%);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-medium;
+    background: linear-gradient(135deg, hsl(var(--background)) 0%, hsl(240 8% 94%) 100%);
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply backdrop-blur-sm bg-white/80 dark:bg-gray-900/80;
+  }
+  
+  .shimmer {
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    animation: shimmer 2s infinite;
+  }
+  
+  @keyframes shimmer {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+  }
+  
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite alternate;
+  }
+  
+  @keyframes pulse-glow {
+    from { box-shadow: 0 0 20px hsl(var(--primary) / 0.2); }
+    to { box-shadow: 0 0 30px hsl(var(--primary) / 0.4); }
+  }
+  
+  .float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-5px); }
+  }
+}
